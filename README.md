@@ -21,10 +21,4 @@
 
 玩家请直接使用构建后的角色 ZIP，阅读各自的 README.md。
 
-## SHA-256（分发原件）
 
-    544a4b424a72b363cfe417a53ee2cd3633829d173f8d8509d16096ed1d4e0cf2  BS2-Coop-Guest.zip
-    44505665f8b78b6891bdcfc4120312070613f430923cdda45683da2bdca7c89c  BS2-Coop-Host.zip
-    a6c4b807621cc10872644cf04042b0836073fec9a8eb03f68189cb6508472d67  BS2-Coop-Source.zip
-    e3c871b2a26b434417907e798d543bde98b0ee9b8b968623531e745298721b92  BS2-Invite-Manager-SelfHosted.zip
-    72f5fd5bac8d1e8c1131c9bdd27478e04081e0ddbbadc385e226848e7705e42f  BS2-Self-Hosted-Relay.zip
