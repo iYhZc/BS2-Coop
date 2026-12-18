@@ -1,0 +1,94 @@
+BS2-Coop 许可协议 1.0 / BS2-Coop License 1.0
+Copyright (c) 2026 iYhZc
+
+一、适用范围与授权
+
+本协议适用于 iYhZc 有权授权的 BS2-Coop 原创代码及文档，包括
+gran38_dec18 版 BS2-Coop-Source.zip 中的上述内容。包内关于授权
+尚待确定的旧说明由本协议取代。
+
+在遵守以下条件的前提下，任何个人或组织均可免费使用、复制、修改、
+合并、移植、发布、分发及再许可上述内容。你可以用它为其他 RPG
+制作联机 Mod，也可以闭源发布衍生作品，无须公开源码或改动。
+
+二、分发时保留链接
+
+对外分发本项目全部或实质性部分时，无论是否修改、以源码还是编译
+形式提供，均须在发布页、项目说明、随附文档或软件界面中至少一处
+清楚列出以下链接。仅供个人或内部使用且未对外分发时，无须展示。
+
+https://github.com/iYhZc/BS2-Coop
+
+三、商用前联系
+
+将本项目全部或实质性部分用于商业用途前，请先关注作者的哔哩哔哩
+账号，并通过该账号私信简述项目和商业用途。已关注者直接私信即可。
+成功发送私信即满足联系要求，无须等待回复或另行批准。
+
+https://space.bilibili.com/3546919024462726
+
+商业用途包括销售 Mod、提供付费联机服务或将代码集成到商业产品中。
+即使未对外分发，商用前也须联系。非商业使用无须关注或私信。
+对外分发商业作品时，第二条同样适用。
+
+四、第三方权利与免责声明
+
+游戏本体、游戏素材、Python 运行时及其他第三方内容不在本授权范围内，
+各自适用其权利人规定的条款。
+
+本软件按现状提供，不提供任何明示或默示的担保，包括适销性、特定用途
+适用性和不侵权担保。在适用法律允许的最大范围内，作者和贡献者不对
+因使用、修改、分发或无法使用本软件而产生的索赔、损失或责任负责。
+
+中英文如有差异，以中文为准。
+
+English translation
+
+1. Scope and permission
+
+This license covers original BS2-Coop code and documentation that iYhZc
+has the right to license, including those in BS2-Coop-Source.zip for
+gran38_dec18. It supersedes the pending-license note in that archive.
+
+Subject to the conditions below, anyone may use, copy, modify, merge,
+port, publish, distribute and sublicense these materials free of charge.
+You may build multiplayer mods for other RPGs and distribute closed-source
+derivatives without disclosing your source code or changes.
+
+2. Attribution on distribution
+
+When distributing all or a substantial portion of the project to others,
+modified or unmodified, in source or compiled form, clearly display the
+following link in at least one place on the release page, in the project
+description, in accompanying documentation or in the user interface.
+No display is required for private or internal use without distribution.
+
+https://github.com/iYhZc/BS2-Coop
+
+3. Contact before commercial use
+
+Before using all or a substantial portion of the project commercially,
+follow the author on Bilibili and send that account a direct message
+briefly describing the project and its commercial use. Existing followers
+need only send the message. Successfully sending it fulfills the contact
+requirement. No reply or separate approval is required.
+
+https://space.bilibili.com/3546919024462726
+
+Commercial use includes selling mods, offering paid multiplayer services
+or integrating the code into a commercial product. Contact is required
+even without distribution. Noncommercial users need not follow or message
+the author. Section 2 also applies to commercial distribution.
+
+4. Third-party rights and disclaimer
+
+The game, game assets, Python runtime and other third-party materials
+are excluded and remain subject to their respective terms.
+
+The software is provided as is, without express or implied warranties,
+including merchantability, fitness for a particular purpose and
+non-infringement. To the fullest extent permitted by law, the authors
+and contributors disclaim liability for claims, losses or damages arising
+from use, modification, distribution or inability to use the software.
+
+The Chinese text governs in case of discrepancies.

@@ -4,11 +4,22 @@
 
 **[下载角色包并查看联机教程](https://github.com/iYhZc/BS2-Coop/releases/latest)**
 
+## 二次开发与许可
+
+欢迎把这套联机代码移植到其他 RPG。**可以闭源发布，无须公开你的源码或改动。**
+
+- **发布时保留链接。** 如果作品包含本项目全部或实质性部分，在发布页、README、随附文档或软件界面中任选一处标注即可。可直接复制下面这行。
+
+  > 联机技术基于 BS2-Coop 开发（https://github.com/iYhZc/BS2-Coop）。
+
+- **商用前请先联系。** 销售 Mod、提供付费联机服务或集成到商业产品前，请关注[作者的 B 站账号](https://space.bilibili.com/3546919024462726)，私信简述项目和商业用途。已关注可直接私信。发送成功即可，无须等待回复。商业发布也要保留上面的链接。
+- **非商业使用无须关注或私信。** 仅供个人或内部使用且未对外分发时，无须展示链接。
+
+完整条款见 [BS2-Coop 许可协议 1.0](./LICENSE)。该协议适用于当前源码包中的项目原创代码与文档，取代包内授权待定的旧说明。游戏及第三方内容遵循各自的许可条款。
+
 ## 开发者构建
 
-下载仓库中的 [BS2-Coop-Source.zip](./BS2-Coop-Source.zip) 并完整解压。版本为 date31_dec18。构建包包含 Mod 源码及 Windows x64 嵌入式 Python 运行库，不含游戏本体、服务器配置或邀请码。
-
-
+下载仓库中的 [BS2-Coop-Source.zip](./BS2-Coop-Source.zip) 并完整解压。版本为 gran38_dec18。构建包包含 Mod 源码及 Windows x64 嵌入式 Python 运行库，不含游戏本体、服务器配置或邀请码。
 
 在普通可写目录解压。需要 Windows x64、.NET Framework 4.x 的 C# 编译器以及能产生 i386 目标文件的 MinGW 工具 gcc、ld、dlltool（加入 PATH）。可直接运行 `common\Python\python.exe -B build.py`，也可以用已安装的 Python 3.11+ 运行 `python -B build.py`。前一种方式使用嵌入式运行库，构建脚本会先加入自身目录。编译工具只在开发机上需要。
 
@@ -20,5 +31,3 @@
 - common/Python 为随角色包提供的 Windows x64 嵌入式运行时，包含角色搜索路径。不要在此目录混入个人包或凭据。构建用的 C# 与原生窗口适配器从源码编译。
 
 玩家请直接使用构建后的角色 ZIP，阅读各自的 README.md。
-
-
