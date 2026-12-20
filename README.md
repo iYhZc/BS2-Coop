@@ -4,6 +4,8 @@
 
 **[下载角色包并查看联机教程](https://github.com/iYhZc/BS2-Coop/releases/latest)**
 
+Windows 房主可直接在管理器中选择「电脑开房」，通过局域网、虚拟局域网或 TCP 内网穿透联机。电脑房间需要双方使用新版 Windows 包。安卓请继续使用云房间。
+
 ## 二次开发与许可
 
 欢迎把这套联机代码移植到其他 RPG。**可以闭源发布，无须公开你的源码或改动。**
@@ -19,7 +21,7 @@
 
 ## 开发者构建
 
-下载仓库中的 [BS2-Coop-Source.zip](./BS2-Coop-Source.zip) 并完整解压。版本为 gran38_dec18。构建包包含 Mod 源码及 Windows x64 嵌入式 Python 运行库，不含游戏本体、服务器配置或邀请码。
+下载仓库中的 [BS2-Coop-Source.zip](./BS2-Coop-Source.zip) 并完整解压。版本为 lan41_dec20。构建包包含 Mod 源码及 Windows x64 嵌入式 Python 运行库，不含游戏本体、服务器配置或邀请码。
 
 在普通可写目录解压。需要 Windows x64、.NET Framework 4.x 的 C# 编译器以及能产生 i386 目标文件的 MinGW 工具 gcc、ld、dlltool（加入 PATH）。可直接运行 `common\Python\python.exe -B build.py`，也可以用已安装的 Python 3.11+ 运行 `python -B build.py`。前一种方式使用嵌入式运行库，构建脚本会先加入自身目录。编译工具只在开发机上需要。
 
